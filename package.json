@@ -31,7 +31,7 @@
   },
   "description": "Playful measurement comparisons: a creative model proposes, Jev checks and chooses, code does the arithmetic.",
   "engines": {
-    "node": ">=24 <25"
+    "node": ">=24 <27"
   },
   "repository": {
     "type": "git",
