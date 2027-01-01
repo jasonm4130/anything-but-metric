@@ -1,16 +1,16 @@
 terraform {
-  required_version = "= 1.12.6"
+  required_version = "1.17.3"
 
   required_providers {
     cloudflare = {
       source  = "registry.terraform.io/cloudflare/cloudflare"
-      version = "= 5.22.0"
+      version = "5.30.0"
     }
     # Cloudflare provider 5.22.0 to 5.26.0 has no resource for AI Gateway custom
     # providers or provider keys, so those two API objects use the REST provider.
     restful = {
       source  = "registry.terraform.io/magodo/restful"
-      version = "= 0.25.2"
+      version = "0.26.0"
     }
   }
 
